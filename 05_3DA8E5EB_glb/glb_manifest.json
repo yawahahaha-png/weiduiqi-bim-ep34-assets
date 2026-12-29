@@ -1,0 +1,518 @@
+[
+  {
+    "source_file": "01_汽车吊_作业展开态.skp",
+    "glb_file": "crane_mobile.glb",
+    "pipeline": "SketchUp 2024 API → NumPy → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      17.444727897644043,
+      14.751846032217145,
+      10.928349763154984
+    ],
+    "scale_factor": 1.22018627097172,
+    "dimensions_m": {
+      "x": 21.285672664642334,
+      "y": 18.000004596076906,
+      "z": 13.337193846702576
+    },
+    "min_y": 0.0,
+    "x_center": -2.384185791015625e-07,
+    "z_center": 1.7881393432617188e-07,
+    "triangles": 47960,
+    "materials_count": 25,
+    "missing_textures": [],
+    "removed": [],
+    "nodes": 29,
+    "parented_meshes": 0,
+    "status": "success",
+    "size_mb": 2.122,
+    "textures_embedded": 0,
+    "cache_key": "121e38f3bcba95f2d70e8c9b0d2c2c475e9ca779ced053433e026ae7209dd243",
+    "forward_axis": "+X",
+    "notes": "支腿展开，尺寸含臂架与支腿。原吊索线补为四根细圆柱，按展开高度定标，车身偏长。"
+  },
+  {
+    "source_file": "02_液压破碎锤炮机.skp",
+    "glb_file": "excavator_breaker.glb",
+    "pipeline": "SketchUp 2024 API → NumPy → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      9.29011249542235,
+      4.680294513702399,
+      3.004355907440178
+    ],
+    "scale_factor": 0.8653301599168387,
+    "dimensions_m": {
+      "x": 8.038028464688978,
+      "y": 4.055113792419497,
+      "z": 2.5919395621167496
+    },
+    "min_y": -6.321468549357404e-14,
+    "x_center": 3.506611392367631e-07,
+    "z_center": 6.280606612563133e-08,
+    "triangles": 47834,
+    "materials_count": 30,
+    "missing_textures": [],
+    "removed": [],
+    "nodes": 30,
+    "parented_meshes": 0,
+    "status": "success",
+    "size_mb": 2.32,
+    "textures_embedded": 0,
+    "cache_key": "085e204ee8cead8cda2a5c8a39a78f3f6b9b40b9fe076702693ac2a75b521a62",
+    "forward_axis": "+X",
+    "notes": "已移除碎石。保留举臂角度，总高约 4.06 m，超过 3.8 m。"
+  },
+  {
+    "source_file": "03_工业平衡重叉车.skp",
+    "glb_file": "forklift.glb",
+    "pipeline": "SketchUp 2024 API → NumPy → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      3.1985669136047363,
+      2.097581148147583,
+      0.9833000302314758
+    ],
+    "scale_factor": 1,
+    "dimensions_m": {
+      "x": 3.1985669136047363,
+      "y": 2.097581148147583,
+      "z": 0.983300045132637
+    },
+    "min_y": 0.0,
+    "x_center": 2.384185791015625e-07,
+    "z_center": 2.2351741790771484e-08,
+    "triangles": 11707,
+    "materials_count": 13,
+    "missing_textures": [],
+    "removed": [],
+    "nodes": 13,
+    "parented_meshes": 0,
+    "status": "success",
+    "size_mb": 0.504,
+    "textures_embedded": 0,
+    "cache_key": "bcae4b174176e3b2562271fd58a7a189bd6c8cf0c3df37c57d012ec97fa22f2a",
+    "forward_axis": "+X",
+    "notes": "保留原尺度，货叉朝 +X。"
+  },
+  {
+    "source_file": "04_工地泥头车_渣土车.skp",
+    "glb_file": "dump_truck.glb",
+    "pipeline": "3ds Max 2024 → FBX → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      8.605470574279025,
+      3.5266023760518586,
+      3.6364859871346944
+    ],
+    "scale_factor": 1,
+    "dimensions_m": {
+      "x": 8.605470418930054,
+      "y": 3.5266023319808113,
+      "z": 3.6364859342575073
+    },
+    "min_y": -6.376181715950224e-08,
+    "x_center": 0.0,
+    "z_center": -0.0,
+    "triangles": 30148,
+    "materials_count": 10,
+    "missing_textures": [],
+    "removed": [],
+    "nodes": 1,
+    "parented_meshes": 0,
+    "status": "success",
+    "size_mb": 2.882,
+    "textures_embedded": 0,
+    "cache_key": "a5df556ebb058b89841e45b273d09e14120044add1d1167056606d8d75e73b39",
+    "forward_axis": "+X",
+    "notes": "按原比例保留。"
+  },
+  {
+    "source_file": "05_全站仪_带三脚架.skp",
+    "glb_file": "total_station.glb",
+    "pipeline": "SketchUp 2024 API → NumPy → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      1.0743822189979255,
+      1.760201943696302,
+      1.2238385993987322
+    ],
+    "scale_factor": 0.937392442900679,
+    "dimensions_m": {
+      "x": 1.0071177799254656,
+      "y": 1.6499999929073965,
+      "z": 1.1472170613706112
+    },
+    "min_y": 0.0,
+    "x_center": -1.5832483768463135e-08,
+    "z_center": 1.30385160446167e-08,
+    "triangles": 12639,
+    "materials_count": 19,
+    "missing_textures": [],
+    "removed": [],
+    "nodes": 19,
+    "parented_meshes": 0,
+    "status": "success",
+    "size_mb": 0.527,
+    "textures_embedded": 0,
+    "cache_key": "a858c9599389e399f44d0cbfcb57afcf43cce9003f02a6de4a62f47430385519",
+    "forward_axis": "+Z",
+    "notes": "含三脚架。"
+  },
+  {
+    "source_file": "06_风镐精修施工员.skp",
+    "glb_file": "worker_jackhammer.glb",
+    "pipeline": "SketchUp 2024 API → NumPy → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      0.4989599883556366,
+      0.9357810020446777,
+      0.7571060061454773
+    ],
+    "scale_factor": 1.8594094090370579,
+    "dimensions_m": {
+      "x": 0.9277709126472473,
+      "y": 1.7400000095367432,
+      "z": 1.407770037651062
+    },
+    "min_y": 0.0,
+    "x_center": 0.0,
+    "z_center": -0.0,
+    "triangles": 11730,
+    "materials_count": 18,
+    "missing_textures": [],
+    "removed": [],
+    "nodes": 18,
+    "parented_meshes": 0,
+    "status": "success",
+    "size_mb": 0.836,
+    "textures_embedded": 0,
+    "cache_key": "2bc2a052b2b7a092e962cd9de2ce678db591b3e776bea33e63bd9f1cd876939a",
+    "forward_axis": "+Z",
+    "notes": "保留风镐和软管。"
+  },
+  {
+    "source_file": "07_气割电焊推车_含气瓶.skp",
+    "glb_file": "welding_cart.glb",
+    "pipeline": "SketchUp 2024 API → NumPy → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      1.2151241302490234,
+      1.3249064683914185,
+      0.4227480888366699
+    ],
+    "scale_factor": 1,
+    "dimensions_m": {
+      "x": 1.2151241302490234,
+      "y": 1.3249064683914185,
+      "z": 0.4227480888366699
+    },
+    "min_y": -5.639932896936113e-18,
+    "x_center": 0.0,
+    "z_center": -0.0,
+    "triangles": 41378,
+    "materials_count": 22,
+    "missing_textures": [],
+    "removed": [],
+    "nodes": 22,
+    "parented_meshes": 0,
+    "status": "success",
+    "size_mb": 1.868,
+    "textures_embedded": 0,
+    "cache_key": "5c665425107fde9c1d6eaacb4574786822854a102194d1b9a93ddb9773d6f39c",
+    "forward_axis": "+X",
+    "notes": "保留气瓶、推车与线缆。"
+  },
+  {
+    "source_file": "08_多层钢管脚手架单元.skp",
+    "glb_file": "scaffold_unit.glb",
+    "pipeline": "SketchUp 2024 API → NumPy → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      9.916970863938332,
+      12.351192474365234,
+      1.8576232194900513
+    ],
+    "scale_factor": 0.6477107385868945,
+    "dimensions_m": {
+      "x": 6.4233285039663315,
+      "y": 8.0,
+      "z": 1.2032025158405304
+    },
+    "min_y": 0.0,
+    "x_center": 5.21540641784668e-08,
+    "z_center": -1.4901161193847656e-08,
+    "triangles": 45747,
+    "materials_count": 3,
+    "missing_textures": [],
+    "removed": [],
+    "nodes": 3,
+    "parented_meshes": 0,
+    "status": "success",
+    "size_mb": 3.267,
+    "textures_embedded": 0,
+    "cache_key": "fe1e391c9c55d8831bcebd5f16127fe0f3ce35682b5a35f0585f77b705782511",
+    "forward_axis": "+Z",
+    "notes": "保留原层数，简化小扣件与杆件截面。按整体 8 m 等比缩小，层间距随之缩小。"
+  },
+  {
+    "source_file": "09_施工工人_带骨骼_3dsMax\\3dfreehub-0000056551-1.max",
+    "glb_file": "worker_rigged.glb",
+    "pipeline": "3ds Max 2024 snapshot → FBX → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      1.2419766214907213,
+      1.7881897122094257,
+      0.31471336164643315
+    ],
+    "scale_factor": 0.9786433665574332,
+    "dimensions_m": {
+      "x": 1.2154617309570312,
+      "y": 1.7499597072601318,
+      "z": 0.307992160320282
+    },
+    "min_y": -1.1920928955078125e-07,
+    "x_center": 3.814697265625e-06,
+    "z_center": 1.862645149230957e-09,
+    "triangles": 47991,
+    "materials_count": 18,
+    "missing_textures": [
+      "file3"
+    ],
+    "removed": [],
+    "nodes": 13,
+    "parented_meshes": 0,
+    "status": "success",
+    "size_mb": 4.445,
+    "textures_embedded": 12,
+    "cache_key": "cbceb1df47f22de6346d04fd8a395a3280074303718346a03761aa32cc10cd57",
+    "forward_axis": "+Z",
+    "notes": "静态单臂抬起站姿，已烘焙，保留 12 张图。"
+  },
+  {
+    "source_file": "10_吊装钢丝绳套_3dsMax\\3dfreehub-0000065495-1.max",
+    "glb_file": "wire_sling.glb",
+    "pipeline": "3ds Max 2024 snapshot → FBX → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      0.2728490520881559,
+      0.06050491685329699,
+      0.1934274231422804
+    ],
+    "scale_factor": 7.54199425616449,
+    "dimensions_m": {
+      "x": 2.5,
+      "y": 0.45632772892713547,
+      "z": 0.2459208220243454
+    },
+    "min_y": 7.450580596923828e-09,
+    "x_center": 0.0,
+    "z_center": 1.862645149230957e-09,
+    "triangles": 47596,
+    "materials_count": 2,
+    "missing_textures": [],
+    "removed": [
+      "2kd1-Plane-23443769-001"
+    ],
+    "nodes": 11,
+    "parented_meshes": 0,
+    "status": "success",
+    "size_mb": 1.247,
+    "textures_embedded": 0,
+    "cache_key": "d99c0ae36de9e6778917fd1164c76713a5e96dffb425d5045290288f1b9e819b",
+    "forward_axis": "+X",
+    "notes": "移除展示底板，保留两根绳套，按组合长度定标。"
+  },
+  {
+    "source_file": "11_挖掘机_IK绑定_3dsMax\\挖掘机1(IK绑定).max",
+    "glb_file": "excavator_rigged.glb",
+    "pipeline": "3ds Max 2024 snapshot → FBX → Blender 4.0 → GLB → EEVEE",
+    "original_dimensions_m": [
+      4.037062194836821,
+      5.5003779986786165,
+      8.473730856571493
+    ],
+    "scale_factor": 1,
+    "dimensions_m": {
+      "x": 8.473730854690075,
+      "y": 5.500308454036713,
+      "z": 2.418872488924535
+    },
+    "min_y": 0.0,
+    "x_center": 2.2724270820617676e-07,
+    "z_center": -6.650225259363651e-09,
+    "triangles": 47983,
+    "materials_count": 11,
+    "missing_textures": [
+      "2tn9-Bitmaptexture-22458155-004",
+      "2tn9-Bitmaptexture-22458155-004.001",
+      "2tn9-Bitmaptexture-22458155-004.002",
+      "2tn9-Bitmaptexture-22458155-004.003",
+      "2tn9-Bitmaptexture-22458155-004.004",
+      "2tn9-Bitmaptexture-22458155-004.005",
+      "2tn9-Mask-22458155-001",
+      "2tn9-Mask-22458155-002",
+      "2tn9-Mask-22458155-003"
+    ],
+    "removed": [],
+    "nodes": 32,
+    "parented_meshes": 15,
+    "status": "success",
+    "size_mb": 1.755,
+    "textures_embedded": 2,
+    "cache_key": "ecae5ea155ac876d1dd4850fad4eaacd83dbff25a299013ca880e7f88d52c4a3",
+    "forward_axis": "+X",
+    "notes": "原姿态举臂高约 5.50 m，超过 3.5 m。按骨骼端点重建 Boom → Stick → Bucket，油缸与软管无 IK 联动。保留 2 张贴图。"
+  },
+  {
+    "dimensions_m": {
+      "x": 0.6355200409889221,
+      "y": 1.4919999837875366,
+      "z": 0.4034999907016754
+    },
+    "min_y": 0.0,
+    "x_center": 2.9802322387695312e-08,
+    "z_center": -0.0,
+    "movable_nodes": {
+      "FeedCarriage": "position.y",
+      "DriveWheel": "rotation.z",
+      "StorageWheel": "rotation.z",
+      "GuidePulley_01": "rotation.z",
+      "GuidePulley_02": "rotation.z",
+      "GuidePulley_03": "rotation.z",
+      "GuidePulley_04": "rotation.z"
+    },
+    "nodes": 8,
+    "source_file": "sculta_custom/wire_saw_stand.sculta",
+    "blend_file": "sculta_custom/wire_saw_stand.blend",
+    "glb_file": "wire_saw_stand.glb",
+    "status": "success",
+    "size_mb": 0.602,
+    "size_bytes": 631160,
+    "triangles": 19656,
+    "original_dimensions_m": [
+      0.6355200409889221,
+      1.4919999837875366,
+      0.4034999907016754
+    ],
+    "materials_count": 5,
+    "textures_embedded": 0,
+    "missing_textures": [],
+    "forward_axis": "+Z",
+    "up_axis": "+Y",
+    "unit": "m",
+    "pipeline": "Sculta 0.4.7 → Blender 4.0 → GLB → EEVEE",
+    "notes": "绳锯轮架，参考 02、03、05、07。固定底座宽 0.635 m，四只导向轮。FeedCarriage 带动主驱动轮及储绳轮。",
+    "node_names": [
+      "DriveWheel",
+      "StorageWheel",
+      "FeedCarriage",
+      "GuidePulley_01",
+      "GuidePulley_02",
+      "GuidePulley_03",
+      "GuidePulley_04",
+      "AnchorFrame"
+    ]
+  },
+  {
+    "dimensions_m": {
+      "x": 1.121999979019165,
+      "y": 1.0429999828338623,
+      "z": 0.7374999523162842
+    },
+    "min_y": 0.0,
+    "x_center": 0.0,
+    "z_center": -0.0,
+    "movable_nodes": {},
+    "nodes": 1,
+    "source_file": "sculta_custom/wire_saw_powerpack.sculta",
+    "blend_file": "sculta_custom/wire_saw_powerpack.blend",
+    "glb_file": "wire_saw_powerpack.glb",
+    "status": "success",
+    "size_mb": 0.426,
+    "size_bytes": 446256,
+    "triangles": 10820,
+    "original_dimensions_m": [
+      1.121999979019165,
+      1.0429999828338623,
+      0.7374999523162842
+    ],
+    "materials_count": 10,
+    "textures_embedded": 0,
+    "missing_textures": [],
+    "forward_axis": "+Z",
+    "up_axis": "+Y",
+    "unit": "m",
+    "pipeline": "Sculta 0.4.7 → Blender 4.0 → GLB → EEVEE",
+    "notes": "绳锯动力站，参考 01、04。PowerCabinet 为静态总成，右侧四个快换接头。",
+    "node_names": [
+      "PowerCabinet"
+    ]
+  },
+  {
+    "dimensions_m": {
+      "x": 0.2735000252723694,
+      "y": 0.414000004529953,
+      "z": 0.19099999964237213
+    },
+    "min_y": 0.0,
+    "x_center": 0.0,
+    "z_center": -0.0,
+    "movable_nodes": {
+      "Plunger": "position.y"
+    },
+    "nodes": 2,
+    "source_file": "sculta_custom/hydraulic_jack.sculta",
+    "blend_file": "sculta_custom/hydraulic_jack.blend",
+    "glb_file": "hydraulic_jack.glb",
+    "status": "success",
+    "size_mb": 0.374,
+    "size_bytes": 392524,
+    "triangles": 10156,
+    "original_dimensions_m": [
+      0.2735000252723694,
+      0.414000004529953,
+      0.19099999964237213
+    ],
+    "materials_count": 5,
+    "textures_embedded": 0,
+    "missing_textures": [],
+    "forward_axis": "+Z",
+    "up_axis": "+Y",
+    "unit": "m",
+    "pipeline": "Sculta 0.4.7 → Blender 4.0 → GLB → EEVEE",
+    "notes": "分离式千斤顶，参考 01、02、03。缸筒直径 0.180 m，含锁紧领口约 0.191 m，包围盒包含油嘴。CylinderBody 固定。",
+    "node_names": [
+      "CylinderBody",
+      "Plunger"
+    ]
+  },
+  {
+    "dimensions_m": {
+      "x": 0.4880000054836273,
+      "y": 0.4659999907016754,
+      "z": 0.3264999985694885
+    },
+    "min_y": 0.0,
+    "x_center": 0.0,
+    "z_center": -0.0,
+    "movable_nodes": {
+      "GaugeNeedle": "rotation.z"
+    },
+    "nodes": 2,
+    "source_file": "sculta_custom/hydraulic_pump.sculta",
+    "blend_file": "sculta_custom/hydraulic_pump.blend",
+    "glb_file": "hydraulic_pump.glb",
+    "status": "success",
+    "size_mb": 0.262,
+    "size_bytes": 274568,
+    "triangles": 6908,
+    "original_dimensions_m": [
+      0.4880000054836273,
+      0.4659999907016754,
+      0.3264999985694885
+    ],
+    "materials_count": 8,
+    "textures_embedded": 0,
+    "missing_textures": [],
+    "forward_axis": "+Z",
+    "up_axis": "+Y",
+    "unit": "m",
+    "pipeline": "Sculta 0.4.7 → Blender 4.0 → GLB → EEVEE",
+    "notes": "双路电动泵站，参考 05、07。PumpFrame 固定，指针轴心位于表盘中心。",
+    "node_names": [
+      "GaugeNeedle",
+      "PumpFrame"
+    ]
+  }
+]
